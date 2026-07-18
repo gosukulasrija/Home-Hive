@@ -1,0 +1,58 @@
+.features-page{
+
+    padding:40px;
+
+    text-align:center;
+
+}
+
+
+.features-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+
+.feature-card{
+
+    width:250px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px #ddd;
+
+    transition:.3s;
+
+}
+
+
+.feature-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+.feature-card h2{
+
+    color:#ff7a00;
+
+}
+
+
+.feature-card p{
+
+    color:#666;
+
+}

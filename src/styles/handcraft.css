@@ -1,0 +1,26 @@
+.handcraft-page{
+    padding:30px;
+    text-align:center;
+}
+
+.sell-button{
+    background:#ff7a00;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:20px;
+    margin:20px;
+    cursor:pointer;
+}
+
+.sell-button:hover{
+    background:#fb641b;
+}
+
+.handcraft-container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+    margin-top:20px;
+}

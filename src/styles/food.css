@@ -1,0 +1,42 @@
+.food-page{
+    padding:30px;
+    text-align:center;
+}
+
+.add-food{
+    background:#ff7a00;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:20px;
+    margin:20px;
+}
+
+.food-container{
+    display:flex;
+    gap:25px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.food-card{
+    width:250px;
+    padding:20px;
+    background:white;
+    box-shadow:0 5px 15px #ddd;
+    border-radius:15px;
+}
+
+.food-card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.food-card button{
+    background:#ff7a00;
+    color:white;
+    border:none;
+    padding:10px;
+    width:100%;
+    border-radius:10px;
+}
